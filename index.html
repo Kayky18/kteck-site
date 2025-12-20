@@ -20,9 +20,9 @@
 <body>
 
     <header class="fixed-top transition-all">
-        <div class="container">
+        <div class="container" id="">
             <nav class="navbar navbar-expand-lg navbar-light">
-                <a class="navbar-brand" href="#">
+                <a class="navbar-brand" href="#home">
                     <img src="assets/img/logo_oficial.png" width="200px" alt="Kteck Solutions">
                 </a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
@@ -30,11 +30,10 @@
                 </button>
                 <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
                     <ul class="navbar-nav align-items-center">
-                        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#">Sobre Nós</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#">Serviços</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#">Tech Lab</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#">Contato</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#sobre">Sobre Nós</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+                        <li class="nav-item"><a class="nav-link" href="servicos.html#contato">Contato</a></li>
                         <li class="nav-item ms-3">
                             <a href="#" class="btn btn-custom btn-sm">Meus Chamados</a>
                         </li>
@@ -44,34 +43,34 @@
         </div>
     </header>
 
-    <section class="hero-section text-center">
+    <section class="hero-section text-center" id="home">
         <div class="container">
             <div class="row justify-content-center">
                 <div class="col-lg-10">
                     <h1 class="hero-title">Especialistas em Redes, Segurança e Automação para Empresas.</h1>
                     <p class="lead mb-4" style="color: #f5f5f5;">Há mais de 8 anos ajudamos empresas e provedores a construírem infraestruturas de TI seguras, escaláveis e de alta performance.</p>
-                    <a href="#" class="btn btn-custom">Fale com um Especialista</a>
+                    <a href="https://wa.me/5515996641070?text=Ol%C3%A1%20Kteck!%20Desejo%20saber%20mais%20sobre%20os%20servi%C3%A7os" class="btn btn-custom" target="_blank">Fale com um Especialista</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="py-5">
+    <section class="py-5" id="sobre">
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-lg-6 mb-4 mb-lg-0">
-                    <h2 class="fw-bold mb-3">Consultoria em Redes e Tecnologia com Resultados Reais</h2>
-                    <p class="text-muted">A Kteck Solutions é referência em consultoria de TI, redes e cibersegurança. Atuamos lado a lado com empresas e provedores de internet, oferecendo soluções modernas e seguras.</p>
+                    <h2 class="fw-bold mb-3">Consultoria em Redes e Segurança da Informação</h2>
+                    <p class="text-muted">A Kteck Solutions é uma empresa especializada em consultoria de TI, redes e cibersegurança. Atuamos de forma estratégica ao lado de empresas de todos os ramos, oferecendo soluções modernas, seguras e alinhadas às melhores práticas do mercado, com foco em performance, confiabilidade e proteção da informação.</p>
                     <a href="#" class="btn btn-custom mt-3">Mais sobre nós</a>
                 </div>
                 <div class="col-lg-6">
-                    <img src="https://via.placeholder.com/600x400?text=Imagem+Sobre+Nos" class="img-fluid rounded shadow" alt="Sobre Kteck">
+                    <img src="assets/img/rm407-124.jpg" class="img-fluid rounded shadow" alt="Sobre Kteck">
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="py-5 bg-light">
+    <section class="py-5 bg-light" id="beneficios">
         <div class="container">
             <div class="text-center mb-5">
                 <p class="text-uppercase text-primary fw-bold">Benefícios</p>
@@ -82,55 +81,33 @@
                     <div class="feature-box text-center">
                         <div class="feature-icon"><i class="fa-solid fa-headset"></i></div>
                         <h4>Suporte 24/7</h4>
-                        <p class="small text-muted">Equipe pronta para atender sua empresa em qualquer momento.</p>
+                        <p class="small text-muted">Nossa equipe está sempre preparada para atender sua empresa com agilidade e eficiência, sempre que você precisar.</p>
                     </div>
                 </div>
                 <div class="col-md-6 col-lg-3">
                     <div class="feature-box text-center">
                         <div class="feature-icon"><i class="fa-solid fa-user-tie"></i></div>
                         <h4>Consultoria Especializada</h4>
-                        <p class="small text-muted">Profissionais certificados e com experiência em provedores ISP.</p>
+                        <p class="small text-muted">Oferecemos consultoria de TI especializada, auxiliando sua empresa no planejamento, implementação e otimização de soluções tecnológicas. Nosso foco é garantir eficiência, segurança e desempenho, alinhando a tecnologia aos objetivos do seu negócio.</p>
                     </div>
                 </div>
                 <div class="col-md-6 col-lg-3">
                     <div class="feature-box text-center">
                         <div class="feature-icon"><i class="fa-solid fa-chart-line"></i></div>
                         <h4>Escalabilidade</h4>
-                        <p class="small text-muted">Soluções flexíveis que acompanham o crescimento da sua empresa.</p>
+                        <p class="small text-muted">Oferecemos soluções de escalabilidade em TI para preparar sua empresa para crescer com segurança e eficiência. Ajustamos sua infraestrutura tecnológica para suportar aumento de demanda, garantindo desempenho, disponibilidade e continuidade dos serviços.</p>
                     </div>
                 </div>
                 <div class="col-md-6 col-lg-3">
                     <div class="feature-box text-center">
                         <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
                         <h4>Segurança Avançada</h4>
-                        <p class="small text-muted">Firewalls, VPNs, monitoramento e prevenção contra ataques.</p>
+                        <p class="small text-muted">Oferecemos soluções completas em segurança da informação para proteger os dados e sistemas da sua empresa. Atuamos na prevenção, detecção e resposta a ameaças, garantindo confidencialidade, integridade e disponibilidade dos ambientes digitais.</p>
                     </div>
                 </div>
             </div>
             <div class="text-center mt-5">
-                <a href="#" class="btn btn-custom">Fale com um Especialista</a>
-            </div>
-        </div>
-    </section>
-
-    <section class="py-5">
-        <div class="container text-center">
-            <h2 class="fw-bold mb-4">Mais de 200 empresas já confiaram na Kteck</h2>
-            
-            <div class="swiper clientsSwiper">
-                <div class="swiper-wrapper align-items-center">
-                    <div class="swiper-slide"><img src="#" class="client-logo"></div>
-                    <div class="swiper-slide"><img src="#" class="client-logo"></div>
-                    <div class="swiper-slide"><img src="#" class="client-logo"></div>
-                    <div class="swiper-slide"><img src="#" class="client-logo"></div>
-                    <div class="swiper-slide"><img src="#" class="client-logo"></div>
-                    <div class="swiper-slide"><img src="#" class="client-logo"></div>
-                </div>
-            </div>
-
-            <div class="mt-5 p-4 bg-light rounded">
-                <h3 class="h4">Quer fazer parte desse grupo?</h3>
-                <a href="#" class="btn btn-custom mt-2">Fale com um Especialista</a>
+                <a href="https://wa.me/5515996641070?text=Ol%C3%A1%20Kteck!%20Desejo%20saber%20mais%20sobre%20os%20servi%C3%A7os" class="btn btn-custom" target="_blank">Fale com um Especialista</a>
             </div>
         </div>
     </section>
@@ -144,7 +121,7 @@
                     <p>Anos de experiência</p>
                 </div>
                 <div class="col-md-3">
-                    <div class="stat-number">32</div>
+                    <div class="stat-number">+10</div>
                     <p>Projetos de redes</p>
                 </div>
                 <div class="col-md-3">
@@ -159,52 +136,52 @@
         </div>
     </section>
 
-    <section class="py-5">
+    <section class="py-5" id="servicos">
         <div class="container">
             <div class="d-flex justify-content-between align-items-center mb-4">
                 <h2 class="fw-bold">Nossos Serviços</h2>
-                <a href="#" class="btn btn-outline-dark rounded-pill">Ver todos</a>
+                <a href="servicos.html" class="btn btn-outline-light rounded-pill">Ver todos</a>
             </div>
 
             <div class="swiper servicesSwiper">
                 <div class="swiper-wrapper">
                     <div class="swiper-slide">
                         <div class="service-card">
-                            <div class="service-img" style="background-image: url('#');"></div>
+                            <div class="service-img" style="background-image: url('assets/img/services/redes.jpg');"></div>
                             <div class="service-content">
-                                <h5>Redes e Cibersegurança</h5>
-                                <p class="small text-muted">Firewalls, VPNs e proteção contra ataques.</p>
-                                <a href="#" class="text-primary fw-bold">Saber Mais</a>
+                                <h5>Redes</h5>
+                                <p class="small text-muted">Desenvolvemos soluções em infraestrutura de redes para garantir conectividade estável, segura e de alto desempenho.</p>
+                                <a href="https://wa.me/5515996641070?text=Ol%C3%A1%20Kteck!%20Desejo%20saber%20mais%20sobre%20os%20servi%C3%A7os%20de%20Redes%20e%20Infraestrutura" target="_blank" class="btn btn-outline-primary btn-sm rounded-pill mt-2">Saber Mais</a>
                             </div>
                         </div>
                     </div>
                     <div class="swiper-slide">
                         <div class="service-card">
-                            <div class="service-img" style="background-image: url('#');"></div>
+                            <div class="service-img" style="background-image: url('assets/img/services/outsourcingti.jpg');"></div>
                             <div class="service-content">
                                 <h5>Outsourcing de TI</h5>
-                                <p class="small text-muted">Gestão completa de tecnologia para sua empresa.</p>
-                                <a href="#" class="text-primary fw-bold">Saber Mais</a>
+                                <p class="small text-muted">Atuamos no suporte, monitoramento e manutenção dos ambientes de TI, reduzindo custos, aumentando a eficiência e permitindo que sua empresa foque no que realmente importa.</p>
+                                <a href="https://wa.me/5515996641070?text=Ol%C3%A1%20Kteck!%20Desejo%20saber%20mais%20sobre%20os%20servi%C3%A7os%20de%20Outsourcing" target="_blank" class="btn btn-outline-primary btn-sm rounded-pill mt-2">Saber Mais</a>
                             </div>
                         </div>
                     </div>
                     <div class="swiper-slide">
                         <div class="service-card">
-                            <div class="service-img" style="background-image: url('#');"></div>
+                            <div class="service-img" style="background-image: url('assets/img/services/backup.jpg');"></div>
                             <div class="service-content">
-                                <h5>Backup em Nuvem</h5>
-                                <p class="small text-muted">Armazenamento seguro e redundante.</p>
-                                <a href="#" class="text-primary fw-bold">Saber Mais</a>
+                                <h5>Backup em Nuvem e Local</h5>
+                                <p class="small text-muted">Disponibilizamos soluções de backup local e em nuvem para garantir a proteção e a recuperação dos dados da sua empresa.</p>
+                                <a href="https://wa.me/5515996641070?text=Ol%C3%A1%20Kteck!%20Desejo%20saber%20mais%20sobre%20os%20servi%C3%A7os%20de%20BackUp" target="_blank" class="btn btn-outline-primary btn-sm rounded-pill mt-2">Saber Mais</a>
                             </div>
                         </div>
                     </div>
                      <div class="swiper-slide">
                         <div class="service-card">
-                            <div class="service-img" style="background-image: url('#');"></div>
+                            <div class="service-img" style="background-image: url('assets/img/services/security.jpg');"></div>
                             <div class="service-content">
-                                <h5>Consultoria para ISPs</h5>
-                                <p class="small text-muted">BGP, MPLS, OSPF, PPPoE e CGNAT.</p>
-                                <a href="#" class="text-primary fw-bold">Saber Mais</a>
+                                <h5>Segurança da Informação</h5>
+                                <p class="small text-muted">Atuamos na prevenção, detecção e resposta a ameaças, garantindo confidencialidade, integridade e disponibilidade dos ambientes digitais.</p>
+                                <a href="https://wa.me/5515996641070?text=Ol%C3%A1%20Kteck!%20Desejo%20saber%20mais%20sobre%20os%20servi%C3%A7os%20de%20CyberSecurity" target="_blank" class="btn btn-outline-primary btn-sm rounded-pill mt-2">Saber Mais</a>
                             </div>
                         </div>
                     </div>
@@ -213,52 +190,20 @@
             </div>
         </div>
     </section>
-
-    <section class="py-5 bg-light">
-        <div class="container text-center">
-            <h2 class="fw-bold mb-5">O que nossos clientes dizem</h2>
-            <div class="row g-4">
-                <div class="col-md-4">
-                    <div class="p-4 bg-white rounded shadow-sm h-100">
-                        <div class="text-warning mb-2"><i class="fas fa-quote-left fa-2x"></i></div>
-                        <p class="fst-italic">"Ótimo atendimento, conhecimento vasto em infraestrutura de rede."</p>
-                        <h6 class="fw-bold mt-3">- Fábio Perassolo</h6>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="p-4 bg-white rounded shadow-sm h-100">
-                        <div class="text-warning mb-2"><i class="fas fa-quote-left fa-2x"></i></div>
-                        <p class="fst-italic">"Boa empresa e bom atendimento ao cliente."</p>
-                        <h6 class="fw-bold mt-3">- Iuri Breno</h6>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="p-4 bg-white rounded shadow-sm h-100">
-                        <div class="text-warning mb-2"><i class="fas fa-quote-left fa-2x"></i></div>
-                        <p class="fst-italic">"Profissionais qualificados e certificados, recomendo muito!"</p>
-                        <h6 class="fw-bold mt-3">- Daniel Selbach</h6>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <footer>
         <div class="container">
             <div class="row gy-4">
                 <div class="col-lg-4">
-                    <img src="#" class="mb-3" alt="Logo">
+                    <img src="assets/img/logo2.jpeg" class="mb-3" alt="Logo">
                     <p class="text-muted small">A Kteck é especializada em consultoria e soluções de infraestrutura de redes.</p>
-                    <a href="#" class="btn btn-custom btn-sm">Fale Conosco</a>
+                    <a href="https://wa.me/5515996641070?text=Ol%C3%A1%20Kteck!%20Desejo%20saber%20mais%20sobre%20os%20servi%C3%A7os" class="btn btn-custom btn-sm" target="_blank">Fale Conosco</a>
                 </div>
                 <div class="col-lg-2">
                     <h5 class="fw-bold mb-3">Links Rápidos</h5>
                     <ul class="list-unstyled">
-                        <li><a href="#" class="text-muted small">Home</a></li>
-                        <li><a href="#" class="text-muted small">Sobre Nós</a></li>
-                        <li><a href="#" class="text-muted small">Serviços</a></li>
-                        <li><a href="#" class="text-muted small">Tech Lab</a></li>
-                        <li><a href="#" class="text-muted small">Política de Privacidade</a></li>
+                        <li><a href="#home" class="text-muted small">Home</a></li>
+                        <li><a href="#sobre" class="text-muted small">Sobre Nós</a></li>
+                        <li><a href="#servicos" class="text-muted small">Serviços</a></li>
                     </ul>
                 </div>
                 <div class="col-lg-3">
@@ -270,13 +215,13 @@
                     </ul>
                     <div class="social-icons mt-3">
                         <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://wa.me/5515996641070?text=Ol%C3%A1%20Kteck!%20Desejo%20saber%20mais%20sobre%20os%20servi%C3%A7os" target="_blank"><i class="fab fa-whatsapp"></i></a>
                         <a href="#"><i class="fab fa-facebook-f"></i></a>
                     </div>
                 </div>
                 <div class="col-lg-3 text-center text-lg-end">
-                    <p class="small text-muted mb-0">Desenvolvido por:</p>
-                    <img src="#" alt="Dev">
+                    <p class="small text-muted mb-0">Desenvolvido por:<br>Kayky Marinho - Kteck</p>
+                    
                 </div>
             </div>
             <div class="row mt-5 pt-3 border-top">
@@ -292,5 +237,6 @@
     <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
 
     <script src="assets/js/script.js"></script>
+</div>
 </body>
 </html>
